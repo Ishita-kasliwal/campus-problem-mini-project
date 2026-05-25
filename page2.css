@@ -1,0 +1,102 @@
+select{
+    width:300px;
+    height:40px;
+    border-radius: 10px;
+ 
+}
+
+#issuebox{
+    border: 2px solid white;
+    border-radius: 10px;
+    width:330px;
+    height:365px;
+    box-shadow: 5px 10px 20px #1f3c88;
+   
+
+}
+
+.problemoptn{
+ margin:10px ;
+ 
+}
+
+.offcanvas-header{
+    background-color: #1F3C88;
+    color:white;
+}
+
+#problemhead{
+    background-color: #1F3C88;
+}
+
+#ext_prob{
+    border-radius: 10px;
+    border:3px solid white;
+    box-shadow: 5px 10px 20px #1F3C88;
+    background-color: #1F3C88;
+    color:white;
+
+}
+
+#ext_prob::placeholder{
+    color:white;
+}
+
+.problempic img{
+    height:300px;
+    width:400px;
+    margin-left:10px;
+    border-radius: 10px;
+    box-shadow: 2px 10px 20px #1F3C88 ;
+    border-style:hidden;
+}
+
+.problemborder{
+    color:#1F3C88
+}
+
+.problemcard{
+    /* display flex ki direction by default row hoti hai */
+    display:flex;
+    /* align-items:flex-start mean elements top m arrange ho jayenge */
+    align-items:flex-start;
+    /* image or text ke bich ka space */
+    gap:20px;
+    padding:15px;
+
+
+}
+
+.problemtext{
+    /* text takes remaining space  */
+    flex:1;
+}
+
+#area{
+     border-radius: 10px;
+    border:3px solid white;
+    box-shadow: 5px 10px 20px #1F3C88;
+    background-color: #1F3C88;
+    color:white;
+}
+
+#area::placeholder{
+    color:white;
+}
+
+
+#submit{
+    margin-left: 300px ;
+    border-radius: 10px;
+    border: 3px solid #1F3C88;
+    box-shadow: 5px 10px 20px #1F3C88;
+}
+
+#submit:hover{
+ background-color:#1F3C88;
+ border:3px solid white;
+ color:white;
+}
+
+
+

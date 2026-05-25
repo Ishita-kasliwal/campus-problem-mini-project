@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Campus Problem Reporting</title>
+<link rel="stylesheet" href="page1.css">
+</head>
+
+<body>
+
+<div id="logbox">
+
+<h1 class="gradient-text">Campus Problem Reporting !</h1>
+
+<form onsubmit="handleLogin(event)">
+
+<div id="logoptn">
+
+<h3>
+
+<input type="radio" name="option" value="admin">
+<label>Admin</label>
+
+<br>
+
+<input type="radio" name="option" value="user">
+<label>User</label>
+
+<br><br><br>
+
+<input type="text" name="username" id="loginname" placeholder="Login Name">
+
+<br><br>
+
+<input type="password" name="password" id="password" placeholder="Password">
+
+</h3>
+
+</div>
+
+<p id="forget">Forget Password</p>
+<p id="signin">SignUp(New User)</p>
+
+<div id="lognext">
+<button type="submit" id="nxtbtn">Next</button>
+</div>
+
+</form>
+
+</div>
+
+<script src="page1.js"></script>
+
+</body>
+</html>

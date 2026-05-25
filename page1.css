@@ -1,0 +1,74 @@
+body{
+    min-height:100vh;
+    background-image:url(images.jpg) ;
+    background-size: cover;
+   
+    background-repeat: no-repeat;
+
+}
+
+.gradient-text{
+    background:linear-gradient(90deg,rgb(16, 44, 140),rgb(209, 25, 41));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-align: center;
+    box-shadow : 2px 2px 20px black;
+    animation:  2s linear 0s 1 normal ;
+
+}
+
+#logbox{
+    border:2px solid black;
+    border-radius: 20px;
+    /* margin:150px 300px 150px 300px; this margin is not responsive */
+    margin:80px auto;  
+    /* margin is for centre */
+    width:90%;
+    /* responsive width */
+    max-width: 500px;
+  /* desktop limit */
+    
+   background-color: rgb(231, 231, 242);
+
+}
+
+#logoptn{
+    text-align: center;
+}
+
+#lognext{
+    text-align: end;
+    padding-bottom: 10px;
+    padding-right: 10px;
+   
+    
+}
+
+/* for responsive page */
+ @media(max-width:1240px){
+       #logbox{
+             background-color: rgb(231, 231, 242);
+            
+       } 
+    }
+
+p{
+    color:blue;
+    margin-left: 10px;
+    
+    
+}    
+
+#forget:hover{
+    color:brown;
+}
+
+
+
+#signin:hover{
+    color:brown;
+}
+
+
+
+    

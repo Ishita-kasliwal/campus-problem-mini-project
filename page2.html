@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>page2</title>
+    <!-- css link -->
+    <link rel="stylesheet" href="page2.css">
+
+    <!-- bootstrap css link -->
+    <link rel="stylesheet" href=" https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+</head>
+<body>
+    <!-- bootstrap js link -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+
+    <!-- navbar from bootstrap -->
+    <nav class="navbar" style="background-color: #1F3C88;" data-bs-theme="light">
+  <div class="container-fluid">
+    <a class="navbar-brand text-white" href="#">
+      <img src="campuslogo.png" alt="Logo" width="35" height="35" class="d-inline-block align-text-top">
+      Campus Problem Reporting
+    </a>
+     <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+  </div>
+</nav>
+
+<br>
+<br>
+
+<!-- sidebar menu from bootstrap-->
+ <button class="btn btn-primary" type="button"  data-bs-toggle="offcanvas" data-bs-target="#offcanvasWithBothOptions" aria-controls="offcanvasWithBothOptions">select campus problem</button>
+
+<div class="offcanvas offcanvas-start" data-bs-scroll="true" data-bs-backdrop="true" tabindex="-1" id="offcanvasWithBothOptions" aria-labelledby="offcanvasWithBothOptionsLabel">
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title" id="offcanvasWithBothOptionsLabel" >Campus Problem</h5>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+  <div class="offcanvas-body">
+   <div id="issuebox">
+ 
+ <form onsubmit="submitComplaint(event)">
+
+   <select class="problemoptn" name="safety_and_security" id="safety_security" >
+       
+        <option value=" "disabled selected class="problemhead">Safety and Security </option>
+        <option value="physical safety">Physical Safety</option>
+        <option value="sexual misconduct">Sexual Misconduct</option>
+        <option value="property crimes">Property Crimes</option>
+        <option value="raging">Raging</option>
+        <option value="lack of security measure">Lack of Security Measure</option>
+        <option value="-">-</option>
+      
+    </select>
+
+    <br>
+    
+    <select class="problemoptn" name="Infrastructure_and_maintenance" id="infrastructure_maintenance">
+        <option value="" disabled selected class="problemhead">Infrastructure and Maintenance</option>
+        <option value="general maintenance ">General Maintenance</option>
+        <option value="utilities">Utilities</option>
+        <option value="hygience/cleanliness">Hygience/Cleanliness</option>
+        <option value="campus Accessibility">Campus Accessibility</option>
+        <option value="-">-</option>
+    </select>
+    <br>
+
+    <select class="problemoptn" name="Academic_and_Administrative_Issue" id="academic_and_administrative">
+         <option value="" disabled selected class="problemhead">Academic and Administrative</option>
+        <option value="classroom/Course Issue">Classroom/Course Issue</option>
+        <option value="Attendance/Registration">Attendance/Registration</option>
+        <option value="Academic dishonesty">Academic Dishonesty</option>
+        <option value="library/IT Support">Library/IT Support</option>
+        <option value="Administrative service">Administrative service</option>
+        <option value="-">-</option>
+    </select>
+
+<br>
+
+<select class="problemoptn" name="Residential_and_Housing_Issue" id="residential_housing">
+    <option value="" disabled selected class="problemhead">Residential and Housing</option>
+        <option value="Roommate Conflicts">Roommate Conflicts</option>
+        <option value="Accommodation Storage">Accommodation Storage</option>
+        <option value="Pest Control">Pest Control</option>
+        <option value="Food Problem">Food Problem</option>
+        <option value="Water Problem">Water Problem</option>
+        <option value="-">-</option>
+    </select>
+
+    <br>
+
+    <select class="problemoptn" name="Social_and_Mental_Health_Problem" id="social_mental_health_problem">
+        <option value="" disabled selected class="problemhead">Social and Mental Health</option>
+        <option value="Bullying/Harassment">Bullying/Harassment</option>
+        <option value="Discrimination">Discrimination</option>
+        <option value="Mental Health Crises">Mental Health Crises</option>
+        <option value="Addiction">Addiction</option>
+        <option value="-">-</option>
+      
+    </select>
+
+    <br>
+    
+
+     <select class="problemoptn" name="Campus_services_and_Operations" id="campus_services_andoperations">
+        <option value="" disabled selected class="problemhead">Campus services and Operations</option>
+        <option value="Food service">Food service</option>
+        <option value="Transportation">Transportation</option>
+        <option value="Financial Service">Financial Service</option>
+        <option value="-">-</option>
+        
+    </select>
+    </div>
+     <br>
+
+   <div>
+     <textarea id="area" name="address" placeholder="Write Description and Area of Problem" rows="3" cols="42"></textarea> 
+   </div>
+
+
+    <div>
+    <textarea id="ext_prob" name="other_problem" placeholder="Other Problems" rows="3" cols="42"></textarea>
+</div>
+<br>
+<br>
+<button type="submit" id="submit">submit</button>
+</form>
+  </div>
+</div>
+ 
+
+     
+
+    <br>
+    <br>
+    <!-- safety and security -->
+    <div class="problemcard">
+       <!-- left side pic -->
+     <div class="problempic">
+      <img src="safety and security pic.png" alt="safety and security">
+     </div>
+     
+     
+    <!-- right side text -->
+     <div class="problemtext">
+       <h3 class="problemborder">Campus Safety & Security Concern</h3>
+     <p>Report issues that threaten personal safety or campus security, including:</p>
+
+<p><b>Physical Safety:</b> Assaults, fights, unsafe areas, poor lighting, or delayed emergency response.</p>
+
+<p><b>Sexual Misconduct:</b> Sexual harassment, assault, stalking, or any inappropriate behavior.</p>
+
+
+<p><b>Property Crimes: </b> Theft, vandalism, or damage to personal or campus property.</p>
+
+<p><b>Ragging / Bullying: </b> Harassment, intimidation, or abuse of students, especially freshers.</p>
+
+<p><b>Lack of Security Measures:</b> Insufficient security staff, non-working CCTV, broken access controls, or missing emergency support.
+</p>
+
+<p>Timely reporting helps keep the campus safe and secure for everyone.</p>
+
+    
+     </div>
+     </div>
+
+
+     <!-- infrastructure and maintence -->
+      <div class="problemcard">
+       <!-- left side pic -->
+     <div class="problempic">
+      <img src="infrastructure and maintenance pic.png" alt="safety and security">
+     </div>
+
+     <!-- right side text -->
+     <div class="problemtext">
+       <h3 class="problemborder">Infrastructure And Maintenance </h3>
+     <p>Report problems related to campus facilities, utilities, cleanliness, or accessibility that affect daily activities and safety, including:</p>
+
+<p><b>General Maintenance:</b>Broken doors, windows, elevators, damaged furniture, or poorly maintained buildings.</p>
+
+<p><b>Utilities:</b>Power outages, water supply issues, faulty lighting, or malfunctioning heating and air conditioning systems.</p>
+
+<p><b>Hygiene & Cleanliness:</b>Dirty or unhygienic restrooms, kitchens, hostels, classrooms, and common areas.</p>
+
+<p><b>Campus Accessibility:</b>: Non-functional ramps or lifts, blocked pathways, poor signage, or lack of facilities for persons with disabilities.</p>
+
+<p>Timely reporting helps ensure a safe, clean, and accessible campus environment for everyone.</p>
+
+     </div>
+     </div>
+
+
+     <!-- academic and administrative -->
+      <div class="problemcard">
+       <!-- left side pic -->
+     <div class="problempic">
+      <img src="academic and administrative pic.png" alt="Academic and Administrative Issue">
+     </div>
+
+     <!-- right side text -->
+     <div class="problemtext">
+       <h3 class="problemborder">Academic And Administrative Issue</h3>
+     <p>Report concerns related to academics, examinations, or administrative services that affect learning and student experience, including:</p>
+
+<p><b>Classroom / Course Issues:</b>Poor teaching methods, outdated curriculum, unclear course structure, or unfair grading practices.</p>
+
+<p><b>Attendance / Registration:</b>Problems with class enrollment, registration delays, timetable conflicts, or incorrect attendance records.</p>
+
+<p><b>Academic Dishonesty:</b>Cheating, plagiarism, exam misconduct, or violation of academic integrity policies.</p>
+
+<p><b>Library / IT Support:</b>Limited access to required books, unavailable online resources, slow internet, or faulty IT systems.</p>
+
+<p><b>Administrative Services:</b>Delays, miscommunication, or poor service at student administrative offices.</p>
+
+
+
+<p>Timely reporting helps improve academic quality and administrative efficiency across campus.</p>
+
+     </div>
+     </div>
+
+
+     <!-- residential and housing -->
+     <div class="problemcard">
+       <!-- left side pic -->
+     <div class="problempic">
+      <img src="residential and housing issue pic.png" alt="residential and housing issue">
+     </div>
+
+     <!-- right side text -->
+     <div class="problemtext">
+       <h3 class="problemborder">Residential And Housing Issue </h3>
+     <p>Report problems related to hostel or campus housing that affect comfort, safety, or daily living, including:</p>
+
+<p><b>Roommate Conflicts:</b>Issues related to cleanliness, noise, shared spaces, or incompatible schedules.</p>
+
+<p><b>Accommodation Shortage:</b>Difficulty finding suitable, affordable, or safe housing on or near campus.</p>
+
+<p><b>Pest Control:</b>Presence of insects, rodents, or lack of proper pest management in rooms or common areas.</p>
+
+<p><b>Food Issues:</b>Poor food quality, hygiene concerns, limited meal options, or irregular food services.</p>
+
+<p><b>Water Issues:</b>Water shortage, poor water quality, leakage, or irregular supply.</p>
+
+<p>Timely reporting helps improve living conditions and ensure a safe and comfortable residential environment for all students.</p>
+
+
+
+     </div>
+     </div>
+
+
+
+     <!-- social and mental health  -->
+      <div class="problemcard">
+       <!-- left side pic -->
+     <div class="problempic">
+      <img src="social and mental health concern pic.png" alt="Social and Mental Health Concern">
+     </div>
+
+     <!-- right side text -->
+     <div class="problemtext">
+       <h3 class="problemborder">Social And Mental Health Concern </h3>
+     <p>Report problems related to Social and Mental Health Problems. </p>
+
+<p><b>Bullying / Harassment:</b>Verbal abuse, cyberbullying, intimidation, or repeated behavior that makes students feel unsafe or uncomfortable.</p>
+
+<p><b>Discrimination:</b>Unfair treatment based on gender, caste, religion, disability, background, or any personal identity.</p>
+
+<p><b>Mental Health Crisis:</b>Extreme stress, academic pressure, burnout, anxiety, depression, panic attacks, or emotional distress affecting daily life.</p>
+
+<p><b>Addiction Issues:</b>Substance abuse, alcohol addiction, drug misuse, or other harmful dependencies impacting health and behavior.</p>
+
+<p><b>Lack of Support Services:</b>Inadequate counseling facilities, delayed mental health assistance, or unavailability of trained professionals.</p>
+
+
+
+<p>Reporting these concerns helps create a safe, supportive, and inclusive campus for everyone.</p>
+
+
+
+     </div>
+     </div>
+
+
+     <!-- campus services and operations -->
+     <div class="problemcard">
+       <!-- left side pic -->
+     <div class="problempic">
+      <img src="campus aervices and operation pic.png" alt="Campus Services And Operations">
+     </div>
+
+     <!-- right side text -->
+     <div class="problemtext">
+       <h3 class="problemborder"> Campus Services And Operations </h3>
+     <p></p>
+
+<p><b>Food Services:</b>Poor food quality, unhygienic kitchens, stale or undercooked food, limited meal options, or overpricing in canteens and hostels.</p>
+
+<p><b>Transportation Issues:</b>Lack of parking space for students and staff,Overspeeding or reckless driving by campus vehicles,Drunk or unprofessional drivers,Absence of emergency kits, first-aid, or safety equipment in buses</p>
+
+<p><b>Financial Services:</b>Problems related to tuition fee payments, incorrect fines or penalties, scholarship delays, student loan processing issues, or lack of clear financial guidance.</p>
+
+<p><b>Operational Delays:</b>Late service delivery, poor coordination between departments, or repeated service failures affecting daily campus life.</p>
+
+<p>Reporting these issues ensures safe, reliable, and efficient campus services for all students and staff.</p>
+
+
+
+     </div>
+     </div>
+
+    
+
+
+</body>
+<script src="page2.js"></script>
+</html> 

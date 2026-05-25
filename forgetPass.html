@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recover Password – Campus Problem Reporting</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="forgetPass.css">
+</head>
+<body>
+
+  <div class="bg">
+    <div class="blob blob1"></div>
+    <div class="blob blob2"></div>
+    <div class="blob blob3"></div>
+  </div>
+
+  <div class="card" id="card">
+
+    <div class="steps">
+      <div class="step active" id="dot1">
+        <div class="dot"><span>1</span></div>
+        <p>Identify</p>
+      </div>
+      <div class="line" id="line12"></div>
+      <div class="step" id="dot2">
+        <div class="dot"><span>2</span></div>
+        <p>Verify</p>
+      </div>
+      <div class="line" id="line23"></div>
+      <div class="step" id="dot3">
+        <div class="dot"><span>3</span></div>
+        <p>Reset</p>
+      </div>
+    </div>
+
+    <!-- STEP 1 -->
+    <div class="panel active" id="step1">
+      <div class="icon-wrap">🔍</div>
+      <h2>Find Your Account</h2>
+      <p class="sub">Enter your registered username and email address.</p>
+
+      <div class="field">
+        <label>Username</label>
+        <input type="text" id="s1_username" placeholder="e.g. john_doe" autocomplete="off">
+      </div>
+
+      <div class="field">
+        <label>Email Address</label>
+        <input type="email" id="s1_email" placeholder="you@college.edu">
+      </div>
+
+      <button class="btn" id="sendOtpBtn" onclick="sendOtp()">
+        <span class="btn-text">Send OTP</span>
+        <span class="btn-loader" style="display:none">⏳ Sending…</span>
+      </button>
+
+      <a href="page1.html" class="back-link">← Back to Login</a>
+    </div>
+
+    <!-- STEP 2 -->
+    <div class="panel" id="step2">
+      <div class="icon-wrap">📬</div>
+      <h2>Enter OTP</h2>
+      <p class="sub">A 6-digit code was sent to <strong id="emailDisplay"></strong></p>
+
+      <div class="otp-row">
+        <input class="otp-box" maxlength="1" type="text" inputmode="numeric" id="o1">
+        <input class="otp-box" maxlength="1" type="text" inputmode="numeric" id="o2">
+        <input class="otp-box" maxlength="1" type="text" inputmode="numeric" id="o3">
+        <input class="otp-box" maxlength="1" type="text" inputmode="numeric" id="o4">
+        <input class="otp-box" maxlength="1" type="text" inputmode="numeric" id="o5">
+        <input class="otp-box" maxlength="1" type="text" inputmode="numeric" id="o6">
+      </div>
+
+      <div class="timer-wrap">
+        <span id="timerText">Resend in <b id="countdown">60</b>s</span>
+        <button class="resend-btn" id="resendBtn" onclick="resendOtp()" disabled>Resend OTP</button>
+      </div>
+
+      <button class="btn" onclick="verifyOtp()">
+        <span class="btn-text">Verify OTP</span>
+      </button>
+
+      <button class="ghost-btn" onclick="goStep(1)">← Change Email</button>
+    </div>
+
+    <!-- STEP 3 -->
+    <div class="panel" id="step3">
+      <div class="icon-wrap">🔐</div>
+      <h2>Set New Password</h2>
+      <p class="sub">Choose a strong password for your account.</p>
+
+      <div class="field">
+        <label>New Password</label>
+        <div class="pass-wrap">
+          <input type="password" id="newPass" placeholder="Min 6 characters">
+          <button class="eye" onclick="togglePass('newPass', this)">👁</button>
+        </div>
+      </div>
+
+      <div class="field">
+        <label>Confirm Password</label>
+        <div class="pass-wrap">
+          <input type="password" id="confirmPass" placeholder="Repeat password">
+          <button class="eye" onclick="togglePass('confirmPass', this)">👁</button>
+        </div>
+      </div>
+
+      <div class="strength-bar">
+        <div id="strengthFill"></div>
+      </div>
+      <p id="strengthLabel" class="strength-label"></p>
+
+      <button class="btn" onclick="resetPassword()">
+        <span class="btn-text">Reset Password</span>
+      </button>
+    </div>
+
+    <!-- STEP 4 SUCCESS -->
+    <div class="panel" id="step4">
+      <div class="success-anim">
+        <div class="checkmark">✓</div>
+      </div>
+      <h2>Password Reset!</h2>
+      <p class="sub">Your password has been updated successfully. You can now log in.</p>
+      <button class="btn" onclick="window.location.href='page1.html'">Go to Login →</button>
+    </div>
+
+  </div>
+
+  <script src="forgetPass.js"></script>
+</body>
+</html>

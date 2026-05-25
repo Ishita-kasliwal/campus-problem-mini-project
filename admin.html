@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f4f6f9;
+    }
+
+    header {
+      background: #2c3e50;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+
+    .container {
+      padding: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 15px;
+      margin-bottom: 15px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+
+    table, th, td {
+      border: 1px solid #ddd;
+    }
+
+    th, td {
+      padding: 10px;
+      text-align: left;
+    }
+
+    th {
+      background: #3498db;
+      color: white;
+    }
+
+    .btn {
+      padding: 8px 12px;
+      border: none;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    .logout {
+      background: #e74c3c;
+      color: white;
+      float: right;
+    }
+
+    
+  </style>
+</head>
+<body onload="loadData()">
+
+<header>
+  <h2>Admin Dashboard</h2>
+  
+</header>
+
+<div class="container">
+
+  <div class="card">
+    <h3>Welcome Admin !</h3>
+    <p>Manage user complaints and system data here.</p>
+  </div>
+
+  <div class="card">
+    <h3>User Reports</h3>
+    
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>User</th>
+          <th>Issue</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody id="dataTable">
+      
+      </tbody>
+    </table>
+  </div>
+
+</div>
+
+<script src="admin.js"></script>
+
+</body>
+</html>
